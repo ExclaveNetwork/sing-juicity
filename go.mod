@@ -11,7 +11,7 @@ retract (
 require (
 	github.com/sagernet/quic-go v0.66.0-sing-box-mod.1.0.20261130042949-65dfae751cb1
 	github.com/sagernet/sing v0.9.0-beta.4
-	github.com/sagernet/sing-quic v0.7.2-0.20261130062013-fc401f541d5e
+	github.com/sagernet/sing-quic v0.7.2-0.20261203141856-2c66a5f5ee95
 )
 
 require (
