@@ -409,7 +409,7 @@ func (c *clientConn) NeedHandshakeForWrite() bool {
 
 func (c *clientConn) Read(b []byte) (int, error) {
 	n, err := c.Stream.Read(b)
-	return n, wrapQUICError(err)
+	return n, qtls.WrapError(err)
 }
 
 func (c *clientConn) Write(b []byte) (int, error) {
@@ -422,13 +422,13 @@ func (c *clientConn) Write(b []byte) (int, error) {
 		request.Release()
 		if err != nil {
 			c.parent.closeWithError(exceptions.Cause(err, "create new connection"))
-			return 0, wrapQUICError(err)
+			return 0, qtls.WrapError(err)
 		}
 		c.requestWritten = true
 		return len(b), nil
 	}
 	n, err := c.Stream.Write(b)
-	return n, wrapQUICError(err)
+	return n, qtls.WrapError(err)
 }
 
 func (c *clientConn) Close() error {

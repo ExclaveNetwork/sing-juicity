@@ -9,9 +9,9 @@ retract (
 )
 
 require (
-	github.com/sagernet/quic-go v0.61.0-sing-box-mod.6
+	github.com/sagernet/quic-go v0.61.0-sing-box-mod.16
 	github.com/sagernet/sing v0.9.0-beta.4
-	github.com/sagernet/sing-quic v0.7.1
+	github.com/sagernet/sing-quic v0.7.2-0.20261204043913-9b628e33ef1b
 )
 
 require (

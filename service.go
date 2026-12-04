@@ -338,12 +338,12 @@ type serverConn struct {
 
 func (c *serverConn) Read(p []byte) (int, error) {
 	n, err := c.Stream.Read(p)
-	return n, wrapQUICError(err)
+	return n, qtls.WrapError(err)
 }
 
 func (c *serverConn) Write(p []byte) (int, error) {
 	n, err := c.Stream.Write(p)
-	return n, wrapQUICError(err)
+	return n, qtls.WrapError(err)
 }
 
 func (c *serverConn) LocalAddr() net.Addr {
