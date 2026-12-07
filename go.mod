@@ -11,7 +11,7 @@ retract (
 require (
 	github.com/sagernet/quic-go v0.66.0-sing-box-mod.1.0.20261130042949-65dfae751cb1
 	github.com/sagernet/sing v0.9.0-beta.4
-	github.com/sagernet/sing-quic v0.7.2-0.20261207120018-dcb0eabd7ad3
+	github.com/sagernet/sing-quic v0.7.2-0.20261207120018-5d931954bd65
 )
 
 require (
@@ -19,7 +19,6 @@ require (
 	github.com/klauspost/compress v1.17.9 // indirect
 	github.com/metacubex/utls v1.8.7 // indirect
 	github.com/quic-go/qpack v0.6.0 // indirect
-	go.yaml.in/yaml/v3 v3.0.6 // indirect
 	golang.org/x/crypto v0.54.0 // indirect
 	golang.org/x/exp v0.0.0-20250911091902-df9299821621 // indirect
 	golang.org/x/net v0.56.0 // indirect
