@@ -10,8 +10,8 @@ github.com/sagernet/quic-go v0.66.0-sing-box-mod.1.0.20261130042949-65dfae751cb1
 github.com/sagernet/quic-go v0.66.0-sing-box-mod.1.0.20261130042949-65dfae751cb1/go.mod h1:Zo98Ai4X4V5LfA+9lieDJyoYRQlhMQBvVSWQgD2uNe4=
 github.com/sagernet/sing v0.9.0-beta.4 h1:DYoEzb3FeCZ9bA66hJmL0NFDXckZpa4oYF/VpbFJEkE=
 github.com/sagernet/sing v0.9.0-beta.4/go.mod h1:K3Owt3xPhHugvlnlPPxZJ/exXdaJfEPOTNorGk4AXjo=
-github.com/sagernet/sing-quic v0.7.2-0.20261203141856-2c66a5f5ee95 h1:wfGeEsD/Ev7hXydpRmWF1oqPzGtEedhPeMVIGczL+Ug=
-github.com/sagernet/sing-quic v0.7.2-0.20261203141856-2c66a5f5ee95/go.mod h1:KeWhvh2LMLjXS92V6DYVdH2xcjHaA1psaCcN2XVEdAk=
+github.com/sagernet/sing-quic v0.7.2-0.20261207120018-dcb0eabd7ad3 h1:r78pNlmaxwcEqNF5cFBuRUQbWBmtRrhFT+6lQ/wHhwg=
+github.com/sagernet/sing-quic v0.7.2-0.20261207120018-dcb0eabd7ad3/go.mod h1:UosVu7aIq9mn6AFJrMRXLkAYDTF+W/iYXDsr9fJ4Xe4=
 github.com/stretchr/testify v1.12.1 h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWDWE=
 github.com/stretchr/testify v1.12.1/go.mod h1:MDEgiDPPsNp5cuIrHPPCyornHKgEVbtFUmoNlxoYthg=
 go.yaml.in/yaml/v3 v3.0.6 h1:zcDfvjXEqTQmpjniUBLc91xYJMB2c4QOFxEF/LCEckM=
